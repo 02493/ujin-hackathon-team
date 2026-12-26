@@ -1,4 +1,4 @@
-# Ujin Smart Home — Android Client (Hackathon Project)
+# Ujin Smart Home - Android Client (Hackathon Project)
 
 Мобильное приложение для управления устройствами и сценариями умного дома на базе платформы **Ujin OS**, разработанное в рамках хакатона.
 
@@ -43,15 +43,7 @@
 
 ## Стек технологий (Android)
 
-| Категория | Технологии и компоненты |
-| --- | --- |
-| **Язык разработки** | Kotlin (Coroutines, StateFlow, SharedFlow) |
-| **UI Framework & Дизайн** | Jetpack Compose, Material 3 |
-| **Архитектурный подход** | MVVM |
-| **Навигация** | Jetpack Navigation Compose |
-| **Сетевой слой** | Retrofit 2, OkHttp |
-| **Слой данных (Data)** | Переключение между `RemoteSmartHomeRepository` и `MockSmartHomeRepository`|
-| **Система сборки** | Gradle (Kotlin DSL) |
+ Kotlin | Coroutines | Jetpack Compose | Material 3 | MVVM | Retrofit 2 | OkHttp 
 
 ---
 
